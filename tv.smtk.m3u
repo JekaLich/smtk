@@ -381,22 +381,22 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=NM
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="tvcentr",ТВЦ HD
-https://edge02d.mediavitrina.ru/hls-livef6/tvc/index.m3u8?token=v2.-A-8UH6qZXwBQKbx68Bh9mYmsXDbFi7KcG4KNOxj6jc.TLd6AfxuHHVg6SLhwtKKeREs9UrUzCo7FSQLlbhv0_0.1797860290.170493c6795ff65fc786728298fe04fc
+https://edge03p.mediavitrina.ru/hls-livef5/tvc/index.m3u8?token=v2.yi-F3l4-DXiJlICT1oRLpf9wbscLADvfeFEIcDnENYA.h9hOV5Q0qHUOBsbWMGJGx8yJwrpwwUXIFdhxBcSmjmw.1797881889.8e4a4d5c7a28560f5161e450a038392a
 #EXTINF:-1 group-title="Россия" tvg-id="tvcentr",ТВ Центр
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="5kanal-ru",Пятый канал HD
-https://edge01p.mediavitrina.ru/hls-livef7/5tv/index.m3u8?token=v2.BJHQc_7rmxw_6UHD2TAdKkbjDTKU3yP4aiCPt2u_NeE.eVVQck9v-vvODmhXPTJRa77u_B06iGYiNcGgI8SPoyY.1797860289.3c3dfb05518f61c93a2b657c9c0b0f1c
+https://edge03p.mediavitrina.ru/hls-livef7/5tv/index.m3u8?token=v2.yOe_7uXxGHvqShuZlMZfgnrPW3ulYalwWOzmvLOD7CE.eyN7z3DZDgwxt4SFn5xWFLR5q9_XnNNNLNs2nbzEiaE.1797881889.53642c74f212f3309c58243139a7ef60
 #EXTINF:-1 group-title="Россия" tvg-id="5kanal-ru",Пятый канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="rentv",Рен ТВ HD
-https://edge02r.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?token=v2.ISsENQGouMMsUeC7_Jc8YBUhc3McUhnCmT16F7tmjmM.DiEQVezylbJpYQUNoczDdzpTVzC2Bs77p6fNnZdf1Kg.1797860290.49323f00739b376abc78ad2241d47140
+https://edge06d.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?token=v2.O78HOgHJn3KRvtTtx-NxTsECvGmJEue2LSBDN69sjko.6_GCrz5YmlEJq9CafR9KHMxb0Jr9mMGqIkZomKOtIaQ.1797881889.7a767ce1cdf7def312c4ce3259e6b63b
 #EXTINF:-1 group-title="Россия" tvg-id="rentv",Рен ТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="sts",СТС HD
-https://edge01p.mediavitrina.ru/hls-livef6/ctc/index.m3u8?token=v2.S-nec-TK3VpVFlrMiIpEWmBpQvMlP6fN1ZlS_8QVqVY.YMm2fm533DXgWPpU4cd4T81z3gEKG31ebDTmNRp2HwM.1797860290.57c9c9381ce761f96a51eb14197216ac
+https://edge06r.mediavitrina.ru/hls-livef5/ctc/index.m3u8?token=v2.yRdOprqqcL4eo2qXThSPrjU5FKInabVFvtU9tGkTpTE.SCxd3_vl04ryvlGB6YEnNbCdbSZgZ0RUeGdSI1V98u0.1797881890.de84f3f56cb1eb1a11604bb70d0564a1
 #EXTINF:-1 group-title="Россия" tvg-id="sts",СТС
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
@@ -404,7 +404,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="tnt",ТНТ HD
-https://edge02r.mediavitrina.ru/hls-livef8/tnt/index.m3u8?token=v2.rHWDdwvq_LAWTBDT35l0I6oZE57xugGQepRHYARl3E8.5FZkg2GJaAEjKrTM9Irf0hl4_iuYG4jm-31Mc2MIIY0.1797860292.765a6cf6a2e1f95b6d8c80e9c82f742d
+https://edge02p.mediavitrina.ru/hls-livef7/tnt/index.m3u8?token=v2.icfmQ-1bvlayRBOZpHq4pdNlJHkrVMeSt8dBn8yR42s.cmizuc3K8lKrdM4iNw5O0cfVfEc9KpK8ngPfsN6QBEU.1797881891.cdf00a325aeee1a1b5cfe71cbaa2dd86
 #EXTINF:-1 group-title="Россия" tvg-id="tnt",ТНТ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
@@ -414,13 +414,13 @@ https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=hL
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="piatnica",Пятница! HD
-https://edge07d.mediavitrina.ru/hls-livef7/friday/index.m3u8?token=v2.zF7AUztMPh7cMkC2zpalrQR1SAD2aplvRinx19T0l3Q.ItwEYQKOGJQqO2IQd0QcGlS3mBVKij_aKcaBvQHcA-I.1797860291.482d3df7bb97027fe0d6769fb1aaf8ee
+https://edge06d.mediavitrina.ru/hls-livef8/friday/index.m3u8?token=v2.7oyDagsE9RIo5LsRnwIVQH7D22WmGlCB0SqYcg4PzLU.sQh4D82Kqu-FIy6hsL5U3Wf4XkwC_fBWhw2dKxd7TKE.1797881890.b60e2ed44f743fb16a52cd66a118d897
 #EXTINF:-1 group-title="Россия" tvg-id="zvezda",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="zvezda-plus",Звезда Плюс
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="tv3-ru",ТВ3 HD
-https://edge02p.mediavitrina.ru/hls-livef7/tv3/index.m3u8?token=v2.hx7VJg8umJzJ5W4cQ8h-C-rzS4Hl6BATBi4cVo5FIaY.FK4pnldhOfVotvkJNHts1OZunumLyQZhjV2lUeFkiRY.1797860291.b6bfbf913074d14aecaaeae1a12fb076
+https://edge07d.mediavitrina.ru/hls-livef7/tv3/index.m3u8?token=v2.L31S1w8p_e-QLHj-0Hw83_wbTj4XKERKweYqMEpO9v0.Y_i3JqUSNGxCmN8ICaKQxXirPrUui1XSbgk3mt7QgfU.1797881890.02cf3f973495695965c2338bf0f50199
 #EXTINF:-1 group-title="Россия" tvg-id="rossia-24",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="izvestia",Известия
@@ -436,13 +436,13 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="vmeste-rf",Вместе-РФ
 http://cdn-01.bonus-tv.ru:80/vmesterf/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="domashny",Домашний HD
-https://edge02d.mediavitrina.ru/hls-livef6/ctc-dom/index.m3u8?token=v2.WzQy1wk5-TVOIjD2sEt36QS8JiqKL1EKDfp3hqEF66o.qtZO-zpwUJ1Nqzq73KnsOZRH2MnfsCWl3wyY67PpCNg.1797860290.f10e0ec4395dcb6a7939cc608ae13a00
+https://edge02p.mediavitrina.ru/hls-livef5/ctc-dom/index.m3u8?token=v2.IPaqRD3NfYgR1g4iLsljHonNxrZx25_bSLD1m0p7F_M.Kre_ZYyO5WQ6__LCgt-rsR5WQh1fTCVH-iUgxMVXswY.1797881890.91e74a829e41193fd3cd1ad19ae31762
 #EXTINF:-1 group-title="Россия" tvg-id="8kanal-ru",8 канал
 http://v4.proofix.ru:80/8tv-russia/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="8kanal-eu",8 канал International
 http://v4.proofix.ru:80/8tv-europe/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="otr",ОТР
-https://edge03p.mediavitrina.ru/hls-livef5/otr_0/index.m3u8?token=v2.oHU0Ev78vlVUpxFt-7QfLRR3SIQOVoO-BfJrNu2hKdQ.2MfRpgAGjEyxm_ptrcDDB7-dAFRNcphrf5EVzgVKu00.1797860290.cadb324c5ec4f4d47eec9ada0b33fd99
+https://edge03p.mediavitrina.ru/hls-livef5/otr_0/index.m3u8?token=v2.xP8SfovFWND5Ibi81iqt4JMf5hq4-UJaXvTbdfv7jk8.hfwoQz4plcX8S_xDRTX2kPxsG1ZligO4B9ZZfD_VsUQ.1797881889.3d204735ca26633dd0b0082432195e0e
 #EXTINF:-1 group-title="Россия" tvg-id="spas",Спас
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
